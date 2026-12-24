@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm cxknotjj 👋
+# Hi, I'm Wang Zhengyi 👋
 
 **Java 后端开发 · AI Agent 工程化**
 
@@ -47,7 +47,7 @@
 ## GitHub 数据
 
 <div align="center">
-  <img src="https://githubcard.com/cxknotjj.svg" alt="cxknotjj's GitHub Stats" width="100%">
+  <img src="https://githubcard.com/cxknotjj.svg" alt="Wang Zhengyi's GitHub Stats" width="100%">
 </div>
 
 ## 联系我
