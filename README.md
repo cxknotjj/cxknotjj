@@ -5,7 +5,6 @@
 <div align="center">
 
 <a href="https://github.com/cxknotjj?tab=repositories"><img src="https://img.shields.io/badge/Repositories-18-586bfb?style=flat-square&logo=github&logoColor=white" alt="Repositories"></a>
-<a href="https://deerfect.me"><img src="https://img.shields.io/badge/Homepage-deerfect.me-22d3ee?style=flat-square&logo=googlechrome&logoColor=white" alt="Homepage"></a>
 <img src="https://img.shields.io/badge/Focus-Java%20%7C%20Spring%20%7C%20AI%20Agent-586bfb?style=flat-square" alt="Focus">
 
 </div>
